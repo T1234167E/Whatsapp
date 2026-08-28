@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -9,21 +10,86 @@
 
 <body>
 
-    <div class="container">
+<div class="auth-container">
 
-        <h1>MyChat</h1>
+```
+<div class="logo">
+    <div class="logo-icon">💬</div>
+    <h1>MyChat</h1>
+    <p>Talk to real people.</p>
+</div>
 
-        <p>Real messaging. Real people.</p>
+<!-- LOGIN -->
 
-        <div class="buttons">
-            <button onclick="showMessage()">Get Started</button>
-        </div>
+<div id="loginBox" class="auth-box">
 
-        <p id="message"></p>
+    <h2>Welcome back</h2>
+    <p class="subtitle">Log in to continue chatting</p>
 
+    <input
+        type="text"
+        id="loginUsername"
+        placeholder="Username"
+    >
+
+    <input
+        type="password"
+        id="loginPassword"
+        placeholder="Password"
+    >
+
+    <button onclick="login()">Log In</button>
+
+    <p id="loginError" class="error"></p>
+
+    <div class="switch">
+        Don't have an account?
+        <span onclick="showRegister()">Sign up</span>
     </div>
 
-    <script src="app.js"></script>
+</div>
+
+
+<!-- REGISTER -->
+
+<div id="registerBox" class="auth-box hidden">
+
+    <h2>Create account</h2>
+    <p class="subtitle">Join MyChat</p>
+
+    <input
+        type="text"
+        id="registerUsername"
+        placeholder="Choose a username"
+    >
+
+    <input
+        type="password"
+        id="registerPassword"
+        placeholder="Create a password"
+    >
+
+    <input
+        type="password"
+        id="registerConfirm"
+        placeholder="Confirm password"
+    >
+
+    <button onclick="register()">Create Account</button>
+
+    <p id="registerError" class="error"></p>
+
+    <div class="switch">
+        Already have an account?
+        <span onclick="showLogin()">Log in</span>
+    </div>
+
+</div>
+```
+
+</div>
+
+<script src="app.js"></script>
 
 </body>
 </html>
